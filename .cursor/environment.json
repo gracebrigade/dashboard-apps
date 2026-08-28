@@ -1,0 +1,16 @@
+{
+  "name": "dashboard-apps",
+  "install": "pnpm install",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "pnpm dev"
+    }
+  ],
+  "ports": [
+    {
+      "name": "index (router) dev server",
+      "port": 5173
+    }
+  ]
+}
